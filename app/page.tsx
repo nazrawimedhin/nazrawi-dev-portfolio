@@ -6,10 +6,12 @@ import Skills from "./skills/page";
 import Projects from "./projects/page";
 import Experience from "./experience/page";
 import Footer from "./footer/page";
+import Header from "./header/page";
 
 function page() {
   return (
     <>
+      <Header />
       <Home />
       <About />
       <Services />

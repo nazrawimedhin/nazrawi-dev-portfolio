@@ -3,88 +3,49 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FaLinkedinIn, FaGithub, FaTwitter } from "react-icons/fa";
+import { IoIosMail } from "react-icons/io";
 
 export default function Home() {
   return (
-    <section className="bg-[#0f172a] text-white min-h-screen flex items-center relative overflow-hidden pb-10">
-      <div className="max-w-7xl mx-auto px-6 flex flex-col lg:flex-row items-center justify-between gap-24">
-        {/* LEFT CONTENT */}
-        <div className="max-w-xl space-y-6">
-          <Image
-            className="w-40 h-auto pb-15 pt-20"
-            src="/assets/profile-icon-2-no-bg.png"
-            width={45}
-            height={45}
-            alt="Profile"
-          />
+    <div className="bg-[#0f172a] text-white flex items-center relative overflow-hidden">
+      <div className="max-w-7xl mx-auto gap-24 flex flex-col lg:flex-row items-center justify-between pt-10">
+        {/* LEFT SIDE */}
+        <div className="max-w-xl">
+          <div className="space-y-6">
+            {/* Name */}
+            <h1 className="text-4xl font-bold">Nazrawi Munea</h1>
 
-          {/* Small heading */}
-          <div className="flex items-center gap-3 mt-8">
-            <div className="w-10 h-[2px] bg-white"></div>
-            <div className="w-4 h-[2px] bg-white"></div>
-            <div className="w-2 h-2 bg-white rounded-full"></div>
-            <p className="text-gray-300 font-medium">Nazrawi's dev portfolio</p>
-          </div>
+            {/* Description */}
+            <p className="text-gray-400 leading-relaxed flex text-md">
+              Building scalable, responsive web applications with React, Next.js
+              and TypeScript. Focused on creating intuitive user experiences and
+              solving real-world problems.
+            </p>
 
-          {/* Name */}
-          <h1 className="text-5xl font-bold">Nazrawi Munea</h1>
+            {/* Technologies */}
+            <p className="text-gray-400 font-bold leading-relaxed text-sm/12 pt-4">
+              REACT.JS · NEXT.JS · TYPESCRIPT · JAVASCRIPT
+              <br />
+              MATERIAL UI · MANTINE UI · TAILWIND CSS
+            </p>
 
-          {/* Description */}
-          <p className="text-gray-400 leading-relaxed flex">
-            Frontend Developer building fast, accessible, production-ready web
-            experiences.
-          </p>
+            {/* Buttons */}
+            <div className="flex gap-4 pt-2">
+              <Link href="/about">
+                <button className="button px-3 py-1 bg-gray-200 text-black rounded-md hover:bg-white transition">
+                  View My Work
+                </button>
+              </Link>
 
-          {/* Technologies */}
-          <p className="text-gray-400 font-bold leading-relaxed text-sm/12">
-            REACT.JS · NEXT.JS · TYPESCRIPT · MANTINE UI <br />
-            MATERIAL UI · TAILWIND CSS · BULMA CSS
-          </p>
-
-          {/* Buttons */}
-          <div className="flex gap-4 pt-4">
-            <Link href="/about">
-              <button className="button px-6 py-3 bg-gray-200 text-black rounded-md hover:bg-white transition">
-                About Me
-              </button>
-            </Link>
-
-            <Link href="https://linkedin.com/in/nazrawimunea" target="_blank">
-              <button className="button px-6 py-3 bg-green-500 text-white rounded-md hover:bg-green-600 transition">
-                Hire Me
-              </button>
-            </Link>
-          </div>
-        </div>
-
-        {/* RIGHT SIDE */}
-
-        <div>
-          <div className="flex space-x-12 pb-8">
-            <Link href="/about" className="text-green-400 font-bold">
-              About
-            </Link>
-            <Link href="/projects" className="text-green-400 font-bold">
-              Projects
-            </Link>
-            <Link href="/skills" className="text-green-400 font-bold">
-              Skills
-            </Link>
-          </div>
-
-          <div className="relative flex items-center justify-center gap-8 mt-8">
-            {/* Profile Image */}
-            <div className="relative w-70 h-70 overflow-hidden">
-              <Image
-                src="/assets/profile.png"
-                alt="profile"
-                fill
-                className="object-cover"
-              />
+              <Link href="https://linkedin.com/in/nazrawimunea" target="_blank">
+                <button className="button px-3 py-1 bg-green-500 text-white rounded-md hover:bg-green-600 transition">
+                  Download Resume
+                </button>
+              </Link>
             </div>
 
             {/* Social Icons */}
-            <div className="absolute right-[-30px] flex flex-col gap-6">
+            <div className="flex gap-6 mt-5 pt-3">
               <Link href="https://linkedin.com/in/nazrawimunea" target="_blank">
                 <SocialIcon icon={<FaLinkedinIn />} />
               </Link>
@@ -94,18 +55,35 @@ export default function Home() {
               <Link href="https://twitter.com/@MedhinNazrawi" target="_blank">
                 <SocialIcon icon={<FaTwitter />} />
               </Link>
+              <Link href="mailto:nazrawimedhin@gmail.com" target="_blank">
+                <SocialIcon icon={<IoIosMail />} />
+              </Link>
             </div>
           </div>
         </div>
+
+        {/* RIGHT SIDE */}
+
+        <div className="flex items-center justify-center">
+          {/* Profile Image */}
+          <div className="relative w-75 h-85 overflow-hidden">
+            <Image
+              src="/assets/profile-portrait-4.png"
+              alt="profile"
+              fill
+              className="object-cover"
+            />
+          </div>
+        </div>
       </div>
-    </section>
+    </div>
   );
 }
 
 /* Reusable Social Button */
 function SocialIcon({ icon: icon }: { icon: React.ReactNode }) {
   return (
-    <div className="w-10 h-10 border border-gray-400 rounded-full flex items-center justify-center text-gray-300 hover:bg-white hover:text-black transition cursor-pointer">
+    <div className="w-9 h-9 border border-gray-400 rounded-full flex items-center justify-center text-gray-300 hover:bg-white hover:text-black transition cursor-pointer">
       {icon}
     </div>
   );

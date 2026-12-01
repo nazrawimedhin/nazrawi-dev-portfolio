@@ -69,15 +69,17 @@ export default function Home() {
               <p className="text-md font-semibold">My Featured Project</p>
               <p className="text-sm mt-2 text-gray-400">
                 <strong>TemariShare</strong> - Real-world student resource
-                sharing platform, built with MERN stack
+                sharing platform, built with MERN stack.
                 <br />
                 <span className="text-lg text-green-400">4K+</span> monthly
                 users
               </p>
 
               <div className="text-sm mt-2 text-green-400">
-                <a href="#">Live Site</a>
-                <a href="#" className="ml-4">
+                <a href="https://temarishare.com" target="_blank" rel="noopener noreferrer">
+                  Live Site
+                </a>
+                <a href="https://github.com/nazrawimedhin/temarishare" className="ml-4" target="_blank" rel="noopener noreferrer">
                   GitHub
                 </a>
               </div>
@@ -85,7 +87,7 @@ export default function Home() {
 
             {/* Buttons */}
             <div className="flex gap-4">
-              <Link href="/about">
+              <Link href="/projects">
                 <button className="button px-3 py-1 bg-gray-200 text-black rounded-md hover:bg-white transition">
                   View All Projects
                 </button>

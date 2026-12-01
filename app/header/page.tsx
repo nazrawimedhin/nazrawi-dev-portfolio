@@ -17,7 +17,7 @@ export default function Header() {
 
         {/* Navigation */}
         <div className="hidden md:flex space-x-10">
-          <Link href="/home">
+          <Link href="/">
             <p className="text-sm tracking-widest text-green-400">HOME</p>
           </Link>
           <Link href="/about">
@@ -31,7 +31,7 @@ export default function Header() {
           </Link>
         </div>
 
-        {/* Mobile Menu Button */}
+        {/* Mobile Hamburger */}
         <div className="md:hidden">
           <button className="text-green-400">
             <svg

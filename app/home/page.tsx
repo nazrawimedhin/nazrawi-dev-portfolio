@@ -1,5 +1,3 @@
-"use client";
-
 import Image from "next/image";
 import Link from "next/link";
 import { FaLinkedinIn, FaGithub } from "react-icons/fa";
@@ -18,10 +16,10 @@ import {
 
 export default function Home() {
   return (
-    <div className="bg-[#0f172a] text-white flex items-center relative overflow-hidden">
+    <div className="bg-[#0f172a] text-white flex items-center overflow-hidden">
       <div className="max-w-7xl mx-auto gap-24 flex flex-col lg:flex-row items-center justify-between">
         {/* LEFT SIDE */}
-        <div className="max-w-xl pt-5">
+        <div className="max-w-xl mx-6 pt-4">
           <div className="space-y-6">
             {/* TITLE & Name */}
             <div className="flex flex-col gap-2">
@@ -106,7 +104,7 @@ export default function Home() {
 
         <div className="grid place-items-center">
           {/* Profile Image */}
-          <div className="relative w-75 h-85 overflow-hidden">
+          <div className="relative w-75 h-85 mr-5 overflow-hidden">
             <Image
               src="/assets/profile-portrait-5.png"
               alt="profile"

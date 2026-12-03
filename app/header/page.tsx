@@ -2,11 +2,11 @@ import Link from "next/link";
 
 export default function Header() {
   return (
-    <div className="bg-[#0f172a] text-white justify-center">
-      <div className="max-w-7xl mx-auto gap-30 flex py-8 justify-evenly">
+    <div className="bg-[#0f172a] text-white">
+      <div className="max-w-7xl mx-auto flex py-8 items-center justify-around">
 
         {/* Small heading */}
-        <div className="max-w-xl flex items-center gap-3">
+        <div className="flex items-center gap-3">
           <div className="w-10 h-0.5 bg-white"></div>
           <div className="w-4 h-0.5 bg-white"></div>
           <div className="w-2 h-2 bg-white rounded-full"></div>
@@ -16,7 +16,7 @@ export default function Header() {
         </div>
 
         {/* Navigation */}
-        <div className="hidden md:flex space-x-10">
+        <div className="hidden lg:flex space-x-10 items-center">
           <Link href="/">
             <p className="text-sm tracking-widest text-green-400">HOME</p>
           </Link>
@@ -32,7 +32,7 @@ export default function Header() {
         </div>
 
         {/* Mobile Hamburger */}
-        <div className="md:hidden">
+        <div className="lg:hidden">
           <button className="text-green-400">
             <svg
               xmlns="http://www.w3.org/2000/svg"

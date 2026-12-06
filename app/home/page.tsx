@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { IoIosMail } from "react-icons/io";
@@ -85,17 +84,17 @@ export default function Home() {
 
             {/* Buttons */}
             <div className="flex gap-4">
-              <Link href="/projects">
-                <button className="button px-3 py-1 bg-gray-200 text-black rounded-md hover:bg-white transition">
+              <a href="/projects">
+                <div className="button px-3 py-1 bg-white text-black hover:bg-[#0f172a] hover:text-white rounded-md transition">
                   View All Projects
-                </button>
-              </Link>
+                </div>
+              </a>
 
-              <Link href="https://linkedin.com/in/nazrawimunea" target="_blank">
-                <button className="button px-3 py-1 bg-green-500 text-white rounded-md hover:bg-green-600 transition">
+              <a href="https://drive.google.com/uc?export=download&id=1i1McluE-fjIpX4NfOCHcPhjjDTzPnnTZ" download target="_blank">
+                <div className="button px-3 py-1 border border-green-400 text-green-400 rounded-md hover:bg-green-400 hover:text-black transition">
                   Download Resume
-                </button>
-              </Link>
+                </div>
+              </a>
             </div>
           </div>
         </div>
@@ -114,18 +113,18 @@ export default function Home() {
           </div>
           {/* Social Icons */}
           <div className="flex gap-6 mt-8 pt-3">
-            <Link href="https://linkedin.com/in/nazrawimunea" target="_blank">
+            <a href="https://linkedin.com/in/nazrawimunea" target="_blank">
               <SocialIcon icon={<FaLinkedinIn />} />
-            </Link>
-            <Link href="https://github.com/nazrawimedhin" target="_blank">
+            </a>
+            <a href="https://github.com/nazrawimedhin" target="_blank">
               <SocialIcon icon={<FaGithub />} />
-            </Link>
-            <Link href="https://x.com/@MedhinNazrawi" target="_blank">
+            </a>
+            <a href="https://x.com/@MedhinNazrawi" target="_blank">
               <SocialIcon icon={<FaXTwitter />} />
-            </Link>
-            <Link href="mailto:nazrawimedhin@gmail.com" target="_blank">
+            </a>
+            <a href="mailto:nazrawimedhin1@gmail.com" target="_blank">
               <SocialIcon icon={<IoIosMail />} />
-            </Link>
+            </a>
           </div>
         </div>
       </div>

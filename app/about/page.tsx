@@ -7,16 +7,16 @@ export default function About() {
   ];
 
   return (
-    <section className="relative bg-[#0f172a] text-white py-10 overflow-hidden">
+    <section className="relative bg-[#0f172a] text-white py-25 overflow-hidden">
       {/* Heading */}
       <div className="justify-items-center">
         <div className="flex items-center gap-3 mb-6">
           <div className="w-10 h-0.5 bg-white"></div>
           <div className="w-5 h-0.5 bg-white"></div>
-          <div className="w-2 h-2 bg-green-400 rounded-full"></div>
-          <h3 className="uppercase text-md tracking-widest text-gray-400">
+          <div className="w-2 h-2 bg-white rounded-full"></div>
+          <p className="uppercase text-sm tracking-widest text-green-400">
             About Me
-          </h3>
+          </p>
         </div>
       </div>
 
@@ -45,9 +45,9 @@ export default function About() {
             <h2 className="text-4xl font-bold leading-snug text-green-400">
               Frontend Developer and
             </h2>
-            <h2 className="text-4xl font-bold leading-snug text-green-400">
+            <h1 className="text-4xl font-bold leading-snug text-green-400">
               Web Designer
-            </h2>
+            </h1>
           </div>
 
           {/* Description */}

@@ -72,11 +72,11 @@ export default function Home() {
                 users
               </p>
 
-              <div className="text-sm mt-2 text-green-400">
-                <a href="https://temarishare.com" target="_blank" rel="noopener noreferrer">
+              <div className="text-sm mt-1 text-green-400">
+                <a href="https://temarishare.com" className="hover:underline" target="_blank" rel="noopener noreferrer">
                   Live Site
                 </a>
-                <a href="https://github.com/nazrawimedhin/temarishare" className="ml-4" target="_blank" rel="noopener noreferrer">
+                <a href="https://github.com/nazrawimedhin/temarishare" className="ml-4 hover:underline" target="_blank" rel="noopener noreferrer">
                   GitHub
                 </a>
               </div>

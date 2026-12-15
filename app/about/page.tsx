@@ -52,14 +52,14 @@ export default function AboutPage() {
             I'm a Seattle-based Frontend Developer specializing in React,
             Next.js, and TypeScript, passionate about building scalable,
             accessible, and high-performance web apps. I focus on writing clean,
-            maintainable code, delivering projects on time, and continuously
-            expanding my technical skills.
+            maintainable code and continuously
+            expanding my skills.
           </p>
         </section>
 
         {/* ================= EDUCATION ================= */}
 
-        <section className="mt-6">
+        <section className="mt-10 justify-items-center">
           {/* Section label */}
           <div className="flex items-center justify-center gap-3 mb-1">
             <span className="h-0.5 w-10 bg-white" />

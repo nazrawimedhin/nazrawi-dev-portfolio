@@ -40,8 +40,8 @@ export default function Experience() {
         {/* HEADER */}
         <div className="text-center mb-20">
           <div className="flex justify-center items-center gap-3 mb-4">
-            <div className="w-10 h-[2px] bg-white"></div>
-            <div className="w-4 h-[2px] bg-white"></div>
+            <div className="w-10 h-0.5 bg-white"></div>
+            <div className="w-4 h-0.5 bg-white"></div>
             <div className="w-2 h-2 bg-green-300 rounded-full"></div>
 
             <p className="uppercase tracking-widest text-sm text-gray-400">

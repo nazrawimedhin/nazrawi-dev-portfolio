@@ -1,9 +1,15 @@
+"use client";
+
 import Link from "next/link";
+import { useState } from "react";
 
 export default function Header() {
+
+  const [active, setActive] = useState("HOME");
+
   return (
-    <div className="bg-[#0f172a] text-white">
-      <div className="max-w-7xl mx-auto flex py-8 items-center justify-around">
+    <div className="bg-[#0f172a] text-white flex items-center overflow-hidden">
+      <div className="max-w-7xl sm:mx-auto mx-6 gap-20 sm:gap-55 lg:gap-73 flex py-8 items-center justify-between">
 
         {/* Small heading */}
         <div className="flex items-center gap-3">
@@ -17,17 +23,17 @@ export default function Header() {
 
         {/* Navigation */}
         <div className="hidden lg:flex space-x-10 items-center">
-          <Link href="/">
-            <p className="text-sm tracking-widest text-green-400">HOME</p>
+          <Link href="/" onClick={() => setActive("HOME")}>
+            <p className={`text-sm tracking-widest text-green-400 ${active === "HOME" ? "font-bold" : ""}`}>HOME</p>
           </Link>
-          <Link href="/about">
-            <p className="text-sm tracking-widest text-green-400">ABOUT</p>
+          <Link href="/about" onClick={() => setActive("ABOUT")}>
+            <p className={`text-sm tracking-widest text-green-400 ${active === "ABOUT" ? "font-bold" : ""}`}>ABOUT</p>
           </Link>
-          <Link href="/projects">
-            <p className="text-sm tracking-widest text-green-400">PROJECTS</p>
+          <Link href="/projects" onClick={() => setActive("PROJECTS")}>
+            <p className={`text-sm tracking-widest text-green-400 ${active === "PROJECTS" ? "font-bold" : ""}`}>PROJECTS</p>
           </Link>
-          <Link href="/skills">
-            <p className="text-sm tracking-widest text-green-400">SKILLS</p>
+          <Link href="/skills" onClick={() => setActive("SKILLS")}>
+            <p className={`text-sm tracking-widest text-green-400 ${active === "SKILLS" ? "font-bold" : ""}`}>SKILLS</p>
           </Link>
         </div>
 

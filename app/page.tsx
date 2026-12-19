@@ -1,11 +1,11 @@
 import React from "react";
 import Home from "./home/page";
-import About from "./about/page";
+import Education from "./education/page";
 import Services from "./services/page";
 import Skills from "./skills/page";
 import Projects from "./projects/page";
 import Experience from "./experience/page";
-import Footer from "./footer/page";
+import Footer from "../components/footer";
 import Header from "../components/header";
 
 function page() {
@@ -13,7 +13,7 @@ function page() {
     <>
       <Header />
       <Home />
-      <About />
+      <Education />
       <Services />
       <Skills />
       <Projects />

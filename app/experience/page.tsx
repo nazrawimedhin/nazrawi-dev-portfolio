@@ -1,106 +1,135 @@
-"use client";
-
 import Image from "next/image";
-import { FaBriefcase, FaBookOpen } from "react-icons/fa";
+import Link from "next/link";
 
-export default function Experience() {
-  const timeline = [
-    {
-      date: "June 2024 - July 2025",
-      title: "Website Developer / Ethio Robotics",
-      description:
-        "Designed and implemented responsive user interfaces using React.JS and Next.JS.",
-      icon: <FaBriefcase />,
-      color: "bg-green-400",
-      textColor: "text-green-400",
-    },
-    {
-      date: "May 2023 - Oct 2023",
-      title: "Front-End Developer / Perago Systems",
-      description:
-        "Developed interactive web applications and integrated RESTful APIs to display dynamic data on web pages.",
-      icon: <FaBriefcase />,
-      color: "bg-green-400",
-      textColor: "text-green-400",
-    },
-    {
-      date: "Sept 2022 - June 2023",
-      title: "Front-End Mentor / GDSC - AASTU",
-      description:
-        "Mentored junior developers by providing guidance on Front-End Development best practices and problem solving techniques.",
-      icon: <FaBookOpen />,
-      color: "bg-green-400",
-      textColor: "text-green-400",
-    },
-  ];
+const education = [
+  {
+    id: 1,
+    institution: "Ethio Robo Robotics",
+    degree: "Website Developer and Robotics Instructor",
+    duration: "Jun 2024 – Jul 2025",
+    logo: "/assets/aastu-logo-white.png",
+    description:"Developed and maintained web applications and delivered robotics workshops,",
+    link: "/about/education/aastu",
+  },
+  {
+    id: 2,
+    institution: "African Leadership Experience (ALX)",
+    degree: "Software Engineering Program",
+    duration: "Aug 2021 – Aug 2022",
+    logo: "/assets/alx-logo-white.jpg",
+    description:
+      "12-month immersive software engineering program. Focused on full-stack development and problem-solving.",
+    link: "/about/education/alx",
+  },
+  {
+    id: 3,
+    institution: "University of the People (UOP)",
+    degree: "Bachelor of Science - Computer Science",
+    duration: "Aug 2025 – Current",
+    logo: "/assets/uop-logo-white.png",
+    description:
+      "Currently pursuing a Computer Science degree, with a focus on computer programming and data structures.",
+    link: "/about/education/uop",
+  },
+];
 
+export default function Education() {
   return (
-    <section className="bg-[#0f172a] text-white py-24 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6">
-        {/* HEADER */}
-        <div className="text-center mb-20">
-          <div className="flex justify-center items-center gap-3 mb-4">
-            <div className="w-10 h-0.5 bg-white"></div>
-            <div className="w-4 h-0.5 bg-white"></div>
-            <div className="w-2 h-2 bg-green-300 rounded-full"></div>
+    <main className="min-h-screen bg-[#0f172a] text-white">
+      <div className="mx-auto w-full max-w-6xl px-6 md:px-10 md:py-20">
+        {/* ================= EXPERIENCE ================= */}
 
-            <p className="uppercase tracking-widest text-sm text-gray-400">
-              Employment & Education
-            </p>
+        <section className="mt-10 justify-items-center">
+          {/* Section label */}
+          <div className="flex items-center justify-center gap-3 mb-3">
+            <span className="h-0.5 w-10 bg-white" />
+            <span className="h-0.5 w-5 bg-white" />
+            <span className="h-2 w-2 rounded-full bg-white" />
+
+            <span className="text-sm uppercase tracking-widest text-green-400">
+              Experience
+            </span>
           </div>
 
-          <h2 className="text-4xl md:text-4xl font-bold text-green-400">
-            My Experience Journey
+          <h2 className="text-slate-300 leading-relaxed flex text-md text-center mb-3">
+            My professional journey combines technical expertise with hands-on
+            experience, building a strong foundation in software development,
+            project management, and problem-solving.
           </h2>
-        </div>
 
-        {/* CONTENT */}
-        <div className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 gap-24 max-w-5xl mx-auto">
-          {/* LEFT IMAGE */}
-          <div className="relative md:w-[400] md:h-[500] w-[300] h-[400] rounded-xl shadow-2xl justify-center items-center overflow-hidden mx-auto">
-            <Image
-              src="/assets/resume.png"
-              alt="resume"
-              fill
-              className="object-cover"
-            />
-          </div>
+          {/* Education entries */}
+          <div className="divide-y divide-white/10 max-w-5xl">
+            {education.map((item) => (
+              <article
+                key={item.id}
+                className="grid grid-cols-1 gap-5 py-5 lg:grid-cols-[180px_minmax(0,1fr)] lg:gap-4"
+              >
+                {/* Date */}
+                <div className="text-sm font-medium text-slate-400 mt-3">
+                  {item.duration}
+                </div>
 
-          {/* RIGHT TIMELINE */}
-          <div className="relative">
-            {/* Vertical Line */}
-            <div className="absolute left-4.75 top-0 bottom-0 w-[3px] bg-white/80"></div>
+                {/* Institution content */}
+                <div className="min-w-0">
+                  <div className="flex items-center gap-4">
+                    {/* Institution logo */}
+                    <div className="relative h-8 w-8 shrink-0 overflow-hidden rounded-lg bg-white md:h-10 md:w-10">
+                      <Image
+                        src={item.logo}
+                        alt={`${item.institution} logo`}
+                        fill
+                        className="object-contain p-1"
+                      />
+                    </div>
 
-            <div className="space-y-10">
-              {timeline.map((item, i) => (
-                <div key={i} className="relative pl-24">
-                  {/* ICON */}
-                  <div
-                    className={`absolute left-0 top-0 w-10 h-10 rounded-full border-2 border-white flex items-center justify-center text-2xl text-white ${item.color}`}
-                  >
-                    {item.icon}
+                    {/* Institution name and degree */}
+                    <div className="min-w-0 flex-1">
+                      <h3 className="text-md font-semibold leading-snug text-slate-100 md:text-md">
+                        {item.institution}
+                      </h3>
+
+                      <p className="text-sm leading-relaxed text-slate-300 md:text-sm">
+                        {item.degree}
+                      </p>
+                    </div>
                   </div>
 
-                  {/* DATE */}
-                  <h4 className={`text-sm font-bold mb-2 ${item.textColor}`}>
-                    {item.date}
-                  </h4>
-
-                  {/* TITLE */}
-                  <h3 className="text-lg font-bold mb-6 leading-snug">
-                    {item.title}
-                  </h3>
-
-                  {/* DESCRIPTION */}
-                  <p className="text-gray-400 leading-relaxed text-md">
+                  {/* Description */}
+                  <p className="mt-2 text-md leading-relaxed text-slate-300 md:leading-6">
                     {item.description}
                   </p>
+
+                  {/* Coursework link */}
+                  <Link
+                    href={item.link}
+                    className="group mt-1 inline-flex items-center gap-2 text-sm font-medium text-green-400 transition-colors hover:text-green-300"
+                  >
+                    Coursework &amp; Projects
+                    <svg
+                      aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                    >
+                      <path d="M7 17 17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </Link>
                 </div>
-              ))}
-            </div>
+              </article>
+            ))}
           </div>
-        </div>
+        </section>
+
+        {/* Add your professional experience section here */}
       </div>
-    </section>
+    </main>
   );
 }

@@ -10,9 +10,9 @@ export default function Footer() {
             <div className="max-w-5xl mx-auto">
                 <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-4">
 
-                    {/* Solutions */}
+                    {/* Projects */}
                     <div className="text-center">
-                        <h3 className="mb-8 text-2xl font-bold">Solutions</h3>
+                        <h3 className="mb-8 text-2xl font-bold">Projects</h3>
 
                         <ul className="space-y-5 text-gray-400 text-md">
                             <li>

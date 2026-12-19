@@ -22,14 +22,14 @@ export default function Home() {
           <div className="space-y-6">
             {/* TITLE & Name */}
             <div className="flex flex-col gap-2">
-              <span className="text-sm font- uppercase tracking-widest text-green-400">
+              <span className="text-sm uppercase tracking-widest text-green-400">
                 Frontend Developer
               </span>
-              <h1 className="text-4xl font-bold">Nazrawi Munea</h1>
+              <h1 className="text-4xl font-bold text-slate-100">Nazrawi Munea</h1>
             </div>
 
             {/* Description */}
-            <p className="text-gray-400 leading-relaxed flex text-md">
+            <p className="text-slate-300 leading-relaxed flex text-md">
               I develop responsive, user-focused web applications using React,
               Next.js and TypeScript, turning ideas into practical products.
             </p>
@@ -64,19 +64,30 @@ export default function Home() {
 
             <div className="pt-8">
               <p className="text-md font-semibold">My Featured Project</p>
-              <p className="text-sm mt-2 text-gray-400">
+              <p className="text-sm mt-2 text-slate-300">
                 <strong>TemariShare</strong> - Real-world student resource
                 sharing platform, built with MERN stack.
                 <br />
-                <span className="text-lg text-green-400">4K+</span> monthly
+                <span className="text-lg text-green-400">3K+</span> monthly
                 users
               </p>
 
-              <div className="text-sm mt-1 text-green-400">
-                <a href="https://temarishare.com" className="hover:underline" target="_blank" rel="noopener noreferrer">
+              <div className="flex text-sm mt-1 text-green-400">
+                <a
+                  href="https://temarishare.com"
+                  className="hover:text-green-300"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   Live Site
                 </a>
-                <a href="https://github.com/nazrawimedhin/temarishare" className="ml-4 hover:underline" target="_blank" rel="noopener noreferrer">
+
+                <a
+                  href="https://github.com/nazrawimedhin/temarishare"
+                  className="ml-5 hover:text-green-300"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   GitHub
                 </a>
               </div>
@@ -85,12 +96,16 @@ export default function Home() {
             {/* Buttons */}
             <div className="flex gap-4">
               <a href="/projects">
-                <div className="button px-3 py-1 bg-white text-black hover:bg-[#0f172a] hover:text-white rounded-md transition">
+                <div className="button px-3 py-1 bg-slate-100 text-black hover:bg-[#0f172a] hover:text-slate-100 rounded-md transition">
                   View All Projects
                 </div>
               </a>
 
-              <a href="https://drive.google.com/uc?export=download&id=1i1McluE-fjIpX4NfOCHcPhjjDTzPnnTZ" download target="_blank">
+              <a
+                href="https://drive.google.com/uc?export=download&id=1i1McluE-fjIpX4NfOCHcPhjjDTzPnnTZ"
+                download
+                target="_blank"
+              >
                 <div className="button px-3 py-1 border border-green-400 text-green-400 rounded-md hover:bg-green-400 hover:text-black transition">
                   Download Resume
                 </div>

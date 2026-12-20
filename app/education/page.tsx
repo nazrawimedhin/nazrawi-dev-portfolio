@@ -4,7 +4,7 @@ import Link from "next/link";
 const education = [
   {
     id: 1,
-    institution: "Addis Ababa Science and Technology University",
+    institution: "Addis Ababa Science and Technology University (AASTU)",
     degree: "Bachelor of Engineering — Electrical and Computer Engineering",
     duration: "Sep 2019 – Jun 2024",
     logo: "/assets/aastu-logo-white.png",
@@ -37,10 +37,10 @@ const education = [
 export default function Education() {
   return (
     <main className="min-h-screen bg-[#0f172a] text-white">
-      <div className="mx-auto w-full max-w-6xl px-6 md:px-10 md:py-20">
+      <div className="mx-auto w-full max-w-6xl px-6 md:px-10">
         {/* ================= EDUCATION ================= */}
 
-        <section className="mt-10 justify-items-center">
+        <section className="pt-10 justify-items-center">
           {/* Section label */}
           <div className="flex items-center justify-center gap-3 mb-3">
             <span className="h-0.5 w-10 bg-white" />
@@ -129,7 +129,6 @@ export default function Education() {
           </div>
         </section>
 
-        {/* Add your professional experience section here */}
       </div>
     </main>
   );

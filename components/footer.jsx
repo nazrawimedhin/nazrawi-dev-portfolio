@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Footer() {
     return (
-        <footer className="justify-items-center bg-linear-to-r from-[#111827] to-[#1b2433] text-white">
+        <footer className="justify-items-center bg-linear-to-r bg-[#0f172a] text-slate-100">
             <h2 className="py-10 text-4xl font-extrabold text-green-400">
                 Nazrawi
             </h2>

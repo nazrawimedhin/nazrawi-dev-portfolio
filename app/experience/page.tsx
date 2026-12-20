@@ -36,10 +36,10 @@ const education = [
 export default function Education() {
   return (
     <main className="min-h-screen bg-[#0f172a] text-white">
-      <div className="mx-auto w-full max-w-6xl px-6 md:px-10 md:py-20">
+      <div className="mx-auto w-full max-w-6xl px-6 md:px-10">
         {/* ================= EXPERIENCE ================= */}
 
-        <section className="mt-10 justify-items-center">
+        <section className="pt-10 justify-items-center">
           {/* Section label */}
           <div className="flex items-center justify-center gap-3 mb-3">
             <span className="h-0.5 w-10 bg-white" />

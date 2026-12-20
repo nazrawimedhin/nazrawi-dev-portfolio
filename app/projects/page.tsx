@@ -39,7 +39,7 @@ export default function Projects() {
     active === "All" ? projects : projects.filter((p) => p.category === active);
 
   return (
-    <section className="bg-[#0f172a] text-white py-24">
+    <section className="bg-[#0f172a] text-white min-h-screen pt-10">
       <div className="max-w-5xl mx-auto justify-center">
         {/* HEADER */}
         <div className="flex flex-col lg:flex-row  lg:justify-between gap-6 mb-3">
@@ -72,7 +72,8 @@ export default function Projects() {
         <p className="mt-2 max-w-5xl text-slate-300 md:text-md">
           A collection of projects showcasing my expertise in frontend
           development, from responsive web interfaces to real-world
-          applications.
+          applications. Each project reflects my approach to intuitive design,
+          clean architecture and problem solving.
         </p>
 
         {/* PROJECTS */}

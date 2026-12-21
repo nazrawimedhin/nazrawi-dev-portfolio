@@ -1,39 +1,39 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const education = [
+const experience = [
   {
     id: 1,
-    institution: "Ethio Robo Robotics",
-    degree: "Website Developer and Robotics Instructor",
-    duration: "Jun 2024 – Jul 2025",
-    logo: "/assets/aastu-logo-white.png",
-    description:"Developed and maintained web applications and delivered robotics workshops,",
-    link: "/about/education/aastu",
+    company: "Ethio Robo Robotics",
+    role: "Website Developer and Robotics Instructor",
+    duration: "Jun 2024 – Jul 2026",
+    logo: "/assets/ethio-robo-logo-blue.jpg",
+    description:
+      "Developed and maintained web applications and delivered robotics workshops.",
+    link: "/about/experience/ethio-robo",
   },
   {
     id: 2,
-    institution: "African Leadership Experience (ALX)",
-    degree: "Software Engineering Program",
-    duration: "Aug 2021 – Aug 2022",
-    logo: "/assets/alx-logo-white.jpg",
+    company: "Perago Systems",
+    role: "Software Engineer",
+    duration: "May 2023 – Oct 2023",
+    logo: "/assets/perago-logo-green.jpg",
     description:
-      "12-month immersive software engineering program. Focused on full-stack development and problem-solving.",
-    link: "/about/education/alx",
+      "Integrated RESTful API's, optimized website performance by minimizing load times and resource usage.",
+    link: "/about/experience/perago",
   },
   {
     id: 3,
-    institution: "University of the People (UOP)",
-    degree: "Bachelor of Science - Computer Science",
-    duration: "Aug 2025 – Current",
-    logo: "/assets/uop-logo-white.png",
-    description:
-      "Currently pursuing a Computer Science degree, with a focus on computer programming and data structures.",
-    link: "/about/education/uop",
+    company: "Google Developers Students Club (GDSC - AASTU)",
+    role: "Front-End Development Mentor",
+    duration: "Oct 2022 – Jun 2023",
+    logo: "/assets/gdsc-logo-white.jpg",
+    description: "Mentored junior developers on Front-End Development, focusing on code structure and problem-solving techniques.",
+    link: "/about/experience/gdsc",
   },
 ];
 
-export default function Education() {
+export default function Experience() {
   return (
     <main className="min-h-screen bg-[#0f172a] text-white">
       <div className="mx-auto w-full max-w-6xl px-6 md:px-10">
@@ -57,9 +57,9 @@ export default function Education() {
             project management, and problem-solving.
           </h2>
 
-          {/* Education entries */}
+          {/* experience entries */}
           <div className="divide-y divide-white/10 max-w-5xl">
-            {education.map((item) => (
+            {experience.map((item) => (
               <article
                 key={item.id}
                 className="grid grid-cols-1 gap-5 py-5 lg:grid-cols-[180px_minmax(0,1fr)] lg:gap-4"
@@ -76,20 +76,20 @@ export default function Education() {
                     <div className="relative h-8 w-8 shrink-0 overflow-hidden rounded-lg bg-white md:h-10 md:w-10">
                       <Image
                         src={item.logo}
-                        alt={`${item.institution} logo`}
+                        alt={`${item.company} logo`}
                         fill
                         className="object-contain p-1"
                       />
                     </div>
 
-                    {/* Institution name and degree */}
+                    {/* Company name and role */}
                     <div className="min-w-0 flex-1">
                       <h3 className="text-md font-semibold leading-snug text-slate-100 md:text-md">
-                        {item.institution}
+                        {item.company}
                       </h3>
 
                       <p className="text-sm leading-relaxed text-slate-300 md:text-sm">
-                        {item.degree}
+                        {item.role}
                       </p>
                     </div>
                   </div>
@@ -104,7 +104,7 @@ export default function Education() {
                     href={item.link}
                     className="group mt-1 inline-flex items-center gap-2 text-sm font-medium text-green-400 transition-colors hover:text-green-300"
                   >
-                    Coursework &amp; Projects
+                    Responsibilities &amp; Achievements
                     <svg
                       aria-hidden="true"
                       xmlns="http://www.w3.org/2000/svg"
@@ -127,8 +127,6 @@ export default function Education() {
             ))}
           </div>
         </section>
-
-        {/* Add your professional experience section here */}
       </div>
     </main>
   );

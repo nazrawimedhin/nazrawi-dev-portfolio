@@ -4,9 +4,9 @@ import Link from "next/link";
 const experience = [
   {
     id: 1,
-    company: "Ethio Robo Robotics",
+    company: "Ethio Robotics",
     role: "Website Developer and Robotics Instructor",
-    duration: "Jun 2024 – Jul 2026",
+    duration: "Jun 2024 – Aug 2026",
     logo: "/assets/ethio-robo-logo-blue.jpg",
     description:
       "Developed and maintained web applications and delivered robotics workshops.",
@@ -78,7 +78,7 @@ export default function Experience() {
                         src={item.logo}
                         alt={`${item.company} logo`}
                         fill
-                        className="object-contain p-1"
+                        className="object-contain p-1 rounded-lg"
                       />
                     </div>
 

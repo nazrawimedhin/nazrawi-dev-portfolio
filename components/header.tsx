@@ -5,11 +5,18 @@ import { useState } from "react";
 
 export default function Header() {
 
+  const nav = [
+    { name: "HOME", href: "/" },
+    { name: "PROJECTS", href: "/projects" },
+    { name: "EXPERIENCE", href: "/experience" },
+    { name: "CONTACT", href: "/contact" },
+  ];
+
   const [active, setActive] = useState("HOME");
 
   return (
     <div className="bg-[#0f172a] text-white flex items-center overflow-hidden">
-      <div className="max-w-7xl sm:mx-auto mx-6 gap-20 sm:gap-55 lg:gap-73 flex py-8 items-center justify-between">
+      <div className="max-w-7xl flex sm:mx-auto mx-6 gap-20 sm:gap-55 lg:gap-57 py-8 items-center justify-between">
 
         {/* Small heading */}
         <div className="flex items-center gap-3">
@@ -23,10 +30,14 @@ export default function Header() {
 
         {/* Navigation */}
         <div className="hidden lg:flex space-x-10 items-center">
-          <Link href="/" onClick={() => setActive("HOME")}>
-            <p className={`text-sm tracking-widest text-green-400 ${active === "HOME" ? "font-bold" : ""}`}>HOME</p>
-          </Link>
-          <Link href="/about" onClick={() => setActive("ABOUT")}>
+          {
+            nav.map((item) => (
+              <Link key={item.name} href={item.href} onClick={() => setActive(item.name)}>
+                <p className={`text-sm tracking-widest text-green-400 ${active === item.name ? "font-bold" : ""}`}>{item.name}</p>
+              </Link>
+            ))
+          }
+          {/* <Link href="/about" onClick={() => setActive("ABOUT")}>
             <p className={`text-sm tracking-widest text-green-400 ${active === "ABOUT" ? "font-bold" : ""}`}>ABOUT</p>
           </Link>
           <Link href="/projects" onClick={() => setActive("PROJECTS")}>
@@ -34,7 +45,7 @@ export default function Header() {
           </Link>
           <Link href="/skills" onClick={() => setActive("SKILLS")}>
             <p className={`text-sm tracking-widest text-green-400 ${active === "SKILLS" ? "font-bold" : ""}`}>SKILLS</p>
-          </Link>
+          </Link> */}
         </div>
 
         {/* Mobile Hamburger */}

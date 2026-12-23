@@ -8,7 +8,7 @@ export default function Footer() {
             </h2>
 
             {/* Bottom Divider */}
-            <div className="flex gap-10 max-w-5xl border-t border-white/10 py-5 text-gray-500">
+            <div className="flex gap-10 max-w-5xl items-center border-t border-white/10 py-5 text-gray-500">
                 <div>© {new Date().getFullYear()} Nazrawi. All rights reserved.</div>
 
                 <div className="flex gap-6 justify-center">

@@ -56,7 +56,7 @@ export default function AboutPage() {
             <div className="max-w-[62ch]">
               <div className="space-y-4 text-[1.0625rem] leading-[1.7] text-slate-300 sm:text-md">
                 <p>
-                  I'm a Seattle-based Frontend Developer specializing in React,
+                  I&apos;m a Seattle-based Frontend Developer specializing in React,
                   Next.js, and TypeScript, passionate about building scalable,
                   accessible, and high-performance web applications.
                 </p>

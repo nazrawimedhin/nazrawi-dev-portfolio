@@ -1,8 +1,6 @@
 import Header from "@/components/header";
+import {socials, SocialIcon} from "@/components/utils";
 import Image from "next/image";
-import { FaLinkedinIn, FaGithub } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
-import { IoIosMail } from "react-icons/io";
 import {
   SiJavascript,
   SiMantine,
@@ -15,6 +13,7 @@ import {
 } from "react-icons/si";
 
 export default function Home() {
+
   return (
     <div className="bg-[#0f172a] min-h-screen">
       <Header />
@@ -68,7 +67,9 @@ export default function Home() {
               </div>
 
               <div className="pt-8">
-                <p className="text-md font-semibold text-slate-100">My Featured Project</p>
+                <p className="text-md font-semibold text-slate-100">
+                  My Featured Project
+                </p>
                 <p className="text-sm mt-2 text-slate-300">
                   <strong>TemariShare</strong> - Real-world student resource
                   sharing platform, built with MERN stack.
@@ -131,33 +132,22 @@ export default function Home() {
                 className="object-cover"
               />
             </div>
-            {/* Social Icons */}
+
             <div className="flex gap-6 mt-8 pt-3">
-              <a href="https://linkedin.com/in/nazrawimunea" target="_blank">
-                <SocialIcon icon={<FaLinkedinIn />} />
-              </a>
-              <a href="https://github.com/nazrawimedhin" target="_blank">
-                <SocialIcon icon={<FaGithub />} />
-              </a>
-              <a href="https://x.com/@MedhinNazrawi" target="_blank">
-                <SocialIcon icon={<FaXTwitter />} />
-              </a>
-              <a href="mailto:nazrawimedhin1@gmail.com" target="_blank">
-                <SocialIcon icon={<IoIosMail />} />
-              </a>
+              {socials.map((social, index) => (
+                <a
+                  key={index}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <SocialIcon icon={social.icon} />
+                </a>
+              ))}
             </div>
           </div>
         </div>
       </div>
-    </div>
-  );
-}
-
-/* Reusable Social Button */
-function SocialIcon({ icon: icon }: { icon: React.ReactNode }) {
-  return (
-    <div className="w-9 h-9 border border-gray-400 rounded-full flex items-center justify-center text-gray-300 hover:bg-white hover:text-black transition cursor-pointer">
-      {icon}
     </div>
   );
 }

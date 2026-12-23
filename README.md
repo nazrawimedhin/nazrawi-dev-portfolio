@@ -4,7 +4,7 @@ Seattle, WA · [LinkedIn](https://www.linkedin.com/in/nazrawimunea/) · [GitHub]
 
 I built this portfolio with **Next.js, React, TypeScript, and Tailwind CSS**. It brings together my web projects, my work as a robotics instructor, and my experience mentoring frontend developers in Addis Ababa.
 
-![Seattle’s waterfront, the Space Needle, and Mount Rainier drawn in mint green](./public/portfolio/seattle.png)
+![Seattle’s waterfront, the Space Needle, and Mount Rainier drawn in mint green](./public/assets/seattle-portrait-green.png)
 
 ## Featured project · [TemariShare](https://temarishare.com)
 

@@ -16,6 +16,8 @@ export default function Projects() {
       image: "/assets/project-1.png",
       description:
         "A full-stack educational resource sharing platform helping Ethiopian university students discover and share academic materials.",
+      link: "https://temarishare.com",
+      github: "private",
     },
     {
       title: "Contract Manager",
@@ -24,6 +26,8 @@ export default function Projects() {
       image: "/assets/project-2.png",
       description:
         "A modern web application for a software development company in Addis Ababa to manage contracts of their employees.",
+      link: "https://perago-contract-manager.vercel.app",
+      github: "https://github.com/nazrawimedhin/perago-contract-manager",
     },
     {
       title: "Real Estate Website",
@@ -32,6 +36,8 @@ export default function Projects() {
       image: "/assets/project-3.png",
       description:
         "A UI/UX focused website for a real estate company in Hawassa, featuring a modern user interface.",
+      link: "flintstone-real-estate.vercel.app",
+      github: "https://github.com/nazrawimedhin/flintstone-real-estate",
     },
   ];
 
@@ -116,12 +122,12 @@ export default function Projects() {
               <hr className="my-2 border-t border-gray-800" />
 
               <div className="text-sm text-green-400">
-                <a href="#">Live Site</a>
-                <a href="#" className="ml-4">
+                <a href={project.link}>Live Site</a>
+                <a
+                  href={project.github}
+                  className={`ml-4 ${project.github === "private" ? "pointer-events-none opacity-50 text-slate-400" : ""}`}
+                >
                   Github
-                </a>
-                <a href="#" className="ml-4">
-                  Case Study
                 </a>
               </div>
             </div>

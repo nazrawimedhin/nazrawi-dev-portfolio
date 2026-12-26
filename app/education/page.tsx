@@ -10,7 +10,7 @@ const education = [
     logo: "/assets/aastu-logo-white.png",
     description:
       "Focused on programming, AI and control systems. Built a 2-DOF robotic arm and mentored GDSC developers.",
-    link: "/about/education/aastu",
+    link: "https://github.com/nazrawimedhin/AASTU-Electrical_and_Computer_Engineering",
   },
   {
     id: 2,
@@ -20,7 +20,7 @@ const education = [
     logo: "/assets/alx-logo-white.jpg",
     description:
       "12-month immersive software engineering program. Focused on full-stack development and problem-solving.",
-    link: "/about/education/alx",
+    link: "https://github.com/nazrawimedhin/alx-frontend-javascript",
   },
   {
     id: 3,
@@ -30,7 +30,7 @@ const education = [
     logo: "/assets/uop-logo-white.png",
     description:
       "Currently pursuing a Computer Science degree, with a focus on computer programming and data structures.",
-    link: "/about/education/uop",
+    link: "https://github.com/nazrawimedhin/UOP-Computer_Science",
   },
 ];
 

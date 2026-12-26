@@ -10,7 +10,7 @@ const experience = [
     logo: "/assets/ethio-robo-logo-blue.jpg",
     description:
       "Developed and maintained web applications and delivered robotics workshops.",
-    link: "/about/experience/ethio-robo",
+    link: "https://www.linkedin.com/in/nazrawimunea/details/experience/",
   },
   {
     id: 2,
@@ -20,7 +20,7 @@ const experience = [
     logo: "/assets/perago-logo-green.jpg",
     description:
       "Integrated RESTful API's, optimized website performance by minimizing load times and resource usage.",
-    link: "/about/experience/perago",
+    link: "https://www.linkedin.com/in/nazrawimunea/details/experience/",
   },
   {
     id: 3,
@@ -28,8 +28,9 @@ const experience = [
     role: "Front-End Development Mentor",
     duration: "Oct 2022 – Jun 2023",
     logo: "/assets/gdsc-logo-white.jpg",
-    description: "Mentored junior developers on Front-End Development, focusing on code structure and problem-solving techniques.",
-    link: "/about/experience/gdsc",
+    description:
+      "Mentored junior developers on Front-End Development, focusing on code structure and problem-solving techniques.",
+    link: "https://www.linkedin.com/in/nazrawimunea/details/experience/",
   },
 ];
 
